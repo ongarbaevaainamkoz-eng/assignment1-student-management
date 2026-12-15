@@ -72,13 +72,13 @@ java Main
 ---
 
 ## D. Screenshots
-
 The screenshot below demonstrates the console output of the program, displaying student records, course summary statistics, and array processing results:
+
+![Program Output](docs/screenshots/output.png)
 
 ---
 
 ## E. Reflection
-
 Through this assignment, I practiced translating object-oriented design principles into a working Java application. Implementing the `Student` and `Course` classes helped me understand how objects interact through composition and how static utility methods can process arrays of custom objects cleanly.
 
 One of the main challenges was handling edge cases, such as preventing out-of-bounds array insertions and avoiding `NullPointerException` when iterating over partially filled object arrays. Applying encapsulation proved especially beneficial because keeping fields `private` and validating updates inside methods ensured that invalid GPA values or negative credits could not corrupt the program's state.
